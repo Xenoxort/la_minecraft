@@ -119,7 +119,10 @@ async function tryRecipe(bot, order, ingredients, matches) {
         if (output !== (matches === size ? order.food : null)) {
             throw new Error(`Server craft grid returned ${output} for a ${matches}/${size} test of ${order.food}`);
         }
-        if (output) await bot.putAway(0);
+        if (output) {
+            await bot.putAway(0);
+            await bot.waitForTicks(2);
+        }
     } finally {
         table.close();
     }
@@ -129,8 +132,17 @@ async function tryRecipe(bot, order, ingredients, matches) {
         const window = await bot.openContainer(outbox);
         try {
             await window.deposit(bot.registry.itemsByName[output].id, null, 1);
+            await bot.waitForTicks(2);
         } finally {
             window.close();
+        }
+        const fresh = await bot.openContainer(outbox);
+        try {
+            if (!fresh.containerItems().some(item => item.name === output)) {
+                throw new Error("Fresh delivery chest read did not confirm " + output);
+            }
+        } finally {
+            fresh.close();
         }
     }
     return output;
