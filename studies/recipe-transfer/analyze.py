@@ -28,6 +28,8 @@ def prompt(trial, turn, done, past):
     for id, row in public["orders"].items():
         label = "Delivered." if id in done else "Open."
         lines.append(f'{id} makes {row["food"]}. Rank sum {row["sum"]}. {label}')
+    if "menu_tags" in public:
+        lines.append("Menu labels: " + ", ".join(public["menu_tags"]))
     lines.append("Transferred notes:\n" + trial["knowledge"] if trial["knowledge"] else "Transferred notes: none.")
     lines.append("Your observed tests: " + ("; ".join(past) or "none"))
     return "\n".join(lines)

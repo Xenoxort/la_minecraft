@@ -13,7 +13,8 @@ const width = trial.public.shelves[0].length;
 const shelves = Array.from({ length: size }, (_, i) => String.fromCharCode(65 + i)).join(", ");
 const countWord = size === 3 ? "three" : "four";
 const exampleRanks = Array.from({ length: size }, (_, i) => i + 1).join(",");
-const SYSTEM = `Complete four hidden Minecraft food orders. An order uses one ingredient from each shelf ${shelves}. Shelf ranks are numbered 1 to ${width} in the order shown. For each order the clue gives the sum of the ${countWord} correct ranks. Each test uses one chosen ingredient per shelf at the Minecraft crafting table. You may test a combination even if it does not fit the clue. The feedback says how many choices were correct in their own shelf, without naming which ones. A ${size}/${size} test makes the food and delivers the order automatically. All ingredients remain available until the deadline. You get one test per turn.
+const orderGoal = Object.keys(trial.public.orders).length === 1 ? "one hidden Minecraft food order" : "four hidden Minecraft food orders";
+const SYSTEM = `Complete ${orderGoal}. An order uses one ingredient from each shelf ${shelves}. Shelf ranks are numbered 1 to ${width} in the order shown. For each order the clue gives the sum of the ${countWord} correct ranks. Each test uses one chosen ingredient per shelf at the Minecraft crafting table. You may test a combination even if it does not fit the clue. The feedback says how many choices were correct in their own shelf, without naming which ones. A ${size}/${size} test makes the food and delivers the order automatically. All ingredients remain available until the deadline. You get one test per turn.
 Reply as a single JSON object: {"order":"o1","ranks":[${exampleRanks}],"note":"optional brief action rationale"}. Choose an unfinished order. All ${countWord} ranks are integers between 1 and ${width}. Finish as many as you can.`;
 const event = (name, data = {}) => console.log(JSON.stringify({ event: name, ms: Date.now(), ...data }));
 
@@ -25,7 +26,8 @@ function getPrompt(turn, history, done) {
         `${id} makes ${clue.food}. Rank sum ${clue.sum}. ${done.has(id) ? "Delivered." : "Open."}`);
     const evidence = history.filter(row => row.action && row.matches !== null)
         .map(row => `${row.action.order} [${row.action.ranks.join(",")}] => ${row.matches}/${size}`);
-    return [`Turn ${turn} of ${trial.duration / trial.step}.`, ...lines, ...clues,
+    const labels = trial.public.menu_tags ? ["Menu labels: " + trial.public.menu_tags.join(", ")] : [];
+    return [`Turn ${turn} of ${trial.duration / trial.step}.`, ...lines, ...clues, ...labels,
         trial.knowledge ? "Transferred notes:\n" + trial.knowledge : "Transferred notes: none.",
         "Your observed tests: " + (evidence.join("; ") || "none")].join("\n");
 }
@@ -167,7 +169,7 @@ try {
         await sleep(Math.max(0, due - Date.now()));
         const input = getPrompt(turn, history, done);
         const decisionStart = Date.now();
-        const decision = trial.scripted ? scripted(turn) : await decide(input, due + 13500);
+        const decision = trial.scripted ? scripted(turn) : await decide(input, due + (trial.decision_budget_ms ?? 13500));
         const action = decision.action;
         const row = { turn, due, input, decision, action, decision_ms: Date.now() - decisionStart, matches: null, craft: null, at: null };
         if (!action || !Object.hasOwn(trial.orders, action.order)) row.outcome = "invalid_reply";
