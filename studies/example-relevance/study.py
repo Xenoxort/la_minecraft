@@ -26,7 +26,7 @@ SHELVES = (
     ("dandelion", "poppy", "blue_orchid", "allium", "azure_bluet", "cornflower"),
 )
 TAXONOMY = ("region", "market", "season", "station", "festival", "supplier", "menu", "service")
-ARMS = ("probe", "cal", "solo", "always", "gate", "confirmed")
+ARMS = ("probe", "cal", "solo", "always", "gate", "confirmed", "unrelated")
 STEP = 15
 MAX_TOKENS = 2500
 
@@ -115,8 +115,13 @@ def full_design(phase, targets):
         return [(s, arm) for s in TUNE for arm in (("solo","always") if s % 2 else ("always","solo"))]
     order = list(permutations(("solo","always","gate"))) * 4
     random.Random(90218).shuffle(order)
-    return [(s, arm) for s, seq in zip(TEST, order)
-            for arm in (*seq, *(("confirmed",) if targets[s]["ingredient_overlap"] == 2 else ()))]
+    plan = []
+    for seed, seq in zip(TEST, order):
+        plan.extend((seed, arm) for arm in seq)
+        if targets[seed]["ingredient_overlap"] == 2:
+            controls = ("confirmed", "unrelated")
+            plan.extend((seed, arm) for arm in controls[::1 if seed % 2 else -1])
+    return plan
 
 
 def configuration(phase, turns, plan):
@@ -126,11 +131,20 @@ def configuration(phase, turns, plan):
 def fixture(seed, arm, lane, attempt, phase, material, *, bank, targets, turns):
     target = targets[seed]
     selected, similarity = retrieve(target, bank)
-    source = next(row for row in bank if row["id"] == selected)
+    if arm == "unrelated":
+        # This diagnostic selects a known disjoint card. The cosine policy never uses this control.
+        disjoint = [row for row in bank if all(a != b for a,b in zip(row["ingredients"], target["ingredients"]))]
+        source = min(disjoint, key=lambda row: row["id"])
+        selected, similarity = lookup(target["menu_tags"], [source])
+    else:
+        source = next(row for row in bank if row["id"] == selected)
     shared = [j for j, pair in enumerate(zip(source["ingredients"], target["ingredients"])) if pair[0] == pair[1]]
-    need(selected == target["donor"] and len(shared) == target["ingredient_overlap"], "Invalid similarity scenario")
+    if arm == "unrelated":
+        need(not shared and similarity == 0, "Unrelated control shares features")
+    else:
+        need(selected == target["donor"] and len(shared) == target["ingredient_overlap"], "Invalid similarity scenario")
     threshold = material.get("cutoff")
-    expose = arm in ("always", "confirmed") or arm == "gate" and threshold is not None and similarity >= threshold
+    expose = arm in ("always", "confirmed", "unrelated") or arm == "gate" and threshold is not None and similarity >= threshold
     note = ""
     if expose:
         ingredients = ", ".join(f"shelf {letter}={item}" for letter,item in zip("ABCD",source["ingredients"]))

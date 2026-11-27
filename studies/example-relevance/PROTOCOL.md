@@ -24,7 +24,7 @@ Freeze that cutoff before running the separate set of 24 held-out targets. Each 
 | Always show | The same information and the top archived recipe |
 | Similarity gate | The same information, with the top archived recipe supplied only when it reaches the frozen cutoff |
 
-For the twelve held-out recipes with exactly two shared choices, run a fourth matched condition. Give the same card and identify the two specific ingredients confirmed to carry over. This condition measures the value of reliable component knowledge. The gate receives no ingredient confirmations.
+For the twelve held-out recipes with exactly two shared choices, run two additional matched diagnostic conditions. One gives the same card and identifies the two specific ingredients confirmed to carry over. The other gives a wholly unrelated card with zero ingredient overlap and zero matching labels, in the same format as the unconfirmed nearest card. Choosing this deliberately unrelated diagnostic uses known overlap. Retrieval and threshold decisions continue to use public labels alone. These two controls were fixed before evaluating the tuning outcomes.
 
 ## Outcomes
 
