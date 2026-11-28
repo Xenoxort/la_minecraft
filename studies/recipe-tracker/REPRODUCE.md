@@ -31,6 +31,8 @@ raw=$(mktemp -d)
 tar -xzf "$study/evidence.tar.gz" -C "$raw"
 python3 -B "$study/report.py" "$raw/study" "$raw/bank.json" > "$raw/recomputed.json"
 cmp "$raw/recomputed.json" "$study/results.json"
+# With Matplotlib installed
+python3 -B "$study/plot.py" "$raw/recomputed.json" "$raw/live-tracker"
 ```
 
-The replay independently checks public-only retrieval, each tracker recommendation, whether a passed or overridden model proposal could split the candidates, and every physical Minecraft delivery. Luna’s live decisions may vary across reruns. Sprint cadence and attempt budgets stay fixed.
+The replay independently checks public-only retrieval, each tracker recommendation, whether a passed or overridden model proposal could split the candidates, and every physical Minecraft delivery. Luna’s live decisions may vary across reruns. Decision cadence and attempt budgets stay fixed.

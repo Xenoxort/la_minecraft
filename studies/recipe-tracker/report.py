@@ -8,7 +8,7 @@ from statistics import mean, median
 
 from run_study import ARMS, design, fixture, manifest, relevance
 from analyze import contrast, need, read, verify_batch
-from diagnose import choose, matches
+from diagnose import choose, matches, possible
 
 
 def audit_step(trial, row, remaining):
@@ -55,7 +55,12 @@ def summarize(root, bank, phase):
              and bench[0]["ms"] < trace["start"], "Trial clock started before the bench was verified")
         support = Counter(step["assistance"]["policy"] for step in trace["history"] if "assistance" in step)
         usage = row["usage"]
+        first_changed = None
+        if trial.get("controller", {}).get("reference") is not None:
+            first = trace["history"][0]["assistance"]["board"]["recommended"]
+            first_changed = tuple(first) != choose(possible(trial, "o1", {}), None)
         rows.append({**row, "support":dict(support), "retrieval":trial["retrieval"],
+                     "retrieval_changed_first_recommendation":first_changed,
                      "tokens":usage.get("input",0)+usage.get("output",0),
                      "median_decision_seconds":median(step["decision_ms"]/1000 for step in trace["history"])})
     groups = {}
@@ -72,6 +77,8 @@ def summarize(root, bank, phase):
             "mean_tests":mean(row["tests"] for row in members),
             "total_tests":sum(row["tests"] for row in members), "tokens":sum(row["tokens"] for row in members),
             "statuses":dict(statuses), "support":dict(support),
+            "retrieval_changed_first_recommendation":sum(row["retrieval_changed_first_recommendation"] is True
+                                                         for row in members),
         }
     pairs = {}
     if phase == "study":

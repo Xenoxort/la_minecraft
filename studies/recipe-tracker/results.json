@@ -1,0 +1,4151 @@
+{
+  "contrasts": {
+    "automatic_minus_tracker_retrieval": {
+      "count": {
+        "interval": [
+          -0.125,
+          0
+        ],
+        "mean": -0.041666666666666664,
+        "values": [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "elapsed": {
+        "interval": [
+          -6.563375,
+          1.46075
+        ],
+        "mean": -2.556625,
+        "values": [
+          13.353,
+          -17.113,
+          -16.896,
+          -4.287,
+          -6.158,
+          0.116,
+          -1.869,
+          -0.089,
+          0.093,
+          -2.339,
+          0.029,
+          -30.02,
+          -3.446,
+          0.039,
+          27.091,
+          -4.289,
+          -0.066,
+          -2.559,
+          -2.611,
+          -2.114,
+          -5.959,
+          -2.3,
+          0.014,
+          0.021
+        ]
+      },
+      "tests": {
+        "interval": [
+          -0.3333333333333333,
+          0.16666666666666666
+        ],
+        "mean": -0.08333333333333333,
+        "values": [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "tokens": {
+        "interval": [
+          -3421.4583333333335,
+          -2806.125
+        ],
+        "mean": -3125.2916666666665,
+        "values": [
+          -4276,
+          -3869,
+          -3753,
+          -2773,
+          -4074,
+          -3574,
+          -1831,
+          -2901,
+          -3315,
+          -3528,
+          -3401,
+          -4090,
+          -1241,
+          -3771,
+          -2195,
+          -2878,
+          -3410,
+          -3329,
+          -2529,
+          -1819,
+          -3095,
+          -2629,
+          -2953,
+          -3773
+        ]
+      }
+    },
+    "tracker_minus_solo": {
+      "count": {
+        "interval": [
+          0.08333333333333333,
+          0.5
+        ],
+        "mean": 0.2916666666666667,
+        "values": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "elapsed": {
+        "interval": [
+          -20.542041666666666,
+          -4.844166666666666
+        ],
+        "mean": -12.43575,
+        "values": [
+          -13.266,
+          -22.384,
+          -2.482,
+          -26.252,
+          25.76,
+          -13.493,
+          -9.926,
+          -34.697,
+          7.259,
+          -26.461,
+          22.136,
+          -11.326,
+          -2.924,
+          -8.332,
+          -26.537,
+          11.597,
+          -28.53,
+          -71.524,
+          -19.539,
+          -24.377,
+          -3.49,
+          -6.082,
+          0,
+          -13.588
+        ]
+      },
+      "tests": {
+        "interval": [
+          -0.7083333333333334,
+          0.25
+        ],
+        "mean": -0.20833333333333334,
+        "values": [
+          0,
+          -1,
+          0,
+          -1,
+          2,
+          1,
+          0,
+          -2,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          1,
+          -1,
+          -4,
+          -1,
+          -1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "tokens": {
+        "interval": [
+          -2796.9583333333335,
+          -1713.125
+        ],
+        "mean": -2270.4583333333335,
+        "values": [
+          -3841,
+          -4148,
+          -1656,
+          -2053,
+          680,
+          -2078,
+          -3671,
+          -3492,
+          -13,
+          -2710,
+          -245,
+          -2746,
+          -479,
+          -3181,
+          -2991,
+          -492,
+          -3031,
+          -4555,
+          -2039,
+          -2950,
+          -1316,
+          -3359,
+          -1964,
+          -2161
+        ]
+      }
+    },
+    "tracker_retrieval_minus_solo": {
+      "count": {
+        "interval": [
+          0.20833333333333334,
+          0.5833333333333334
+        ],
+        "mean": 0.375,
+        "values": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "elapsed": {
+        "interval": [
+          -26.267541666666666,
+          -10.111125
+        ],
+        "mean": -18.2525,
+        "values": [
+          -13.353,
+          -20.259,
+          -2.411,
+          -39.217,
+          31.938,
+          -13.521,
+          -53.047,
+          -22.578,
+          7.234,
+          -26.192,
+          8.592,
+          3.608,
+          -16.166,
+          -8.365,
+          -55.623,
+          0.938,
+          -28.517,
+          -25.978,
+          -21.145,
+          -52.312,
+          -15.798,
+          -33.787,
+          -28.547,
+          -13.554
+        ]
+      },
+      "tests": {
+        "interval": [
+          -1.125,
+          -0.08333333333333333
+        ],
+        "mean": -0.5833333333333334,
+        "values": [
+          0,
+          -1,
+          0,
+          -2,
+          2,
+          1,
+          -3,
+          -1,
+          1,
+          0,
+          1,
+          1,
+          -1,
+          0,
+          -3,
+          0,
+          -1,
+          -1,
+          -1,
+          -3,
+          -1,
+          -2,
+          0,
+          0
+        ]
+      },
+      "tokens": {
+        "interval": [
+          -2948.625,
+          -1767.625
+        ],
+        "mean": -2370.7916666666665,
+        "values": [
+          -2851,
+          -2907,
+          -1190,
+          -3090,
+          1680,
+          -1819,
+          -5349,
+          -3808,
+          -282,
+          -2423,
+          -1440,
+          -1497,
+          -1093,
+          -2692,
+          -4712,
+          -544,
+          -2625,
+          -2378,
+          -2452,
+          -3887,
+          -1569,
+          -4083,
+          -3313,
+          -2575
+        ]
+      }
+    },
+    "tracker_retrieval_minus_tracker": {
+      "count": {
+        "interval": [
+          0,
+          0.20833333333333334
+        ],
+        "mean": 0.08333333333333333,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "elapsed": {
+        "interval": [
+          -12.690541666666666,
+          1.4253333333333333
+        ],
+        "mean": -5.81675,
+        "values": [
+          -0.087,
+          2.125,
+          0.071,
+          -12.965,
+          6.178,
+          -0.028,
+          -43.121,
+          12.119,
+          -0.025,
+          0.269,
+          -13.544,
+          14.934,
+          -13.242,
+          -0.033,
+          -29.086,
+          -10.659,
+          0.013,
+          45.546,
+          -1.606,
+          -27.935,
+          -12.308,
+          -27.705,
+          -28.547,
+          0.034
+        ]
+      },
+      "tests": {
+        "interval": [
+          -0.8333333333333334,
+          0.08333333333333333
+        ],
+        "mean": -0.375,
+        "values": [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          -3,
+          1,
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          -2,
+          -1,
+          0,
+          3,
+          0,
+          -2,
+          -1,
+          -2,
+          -1,
+          0
+        ]
+      },
+      "tokens": {
+        "interval": [
+          -481.8333333333333,
+          300.4583333333333
+        ],
+        "mean": -100.33333333333333,
+        "values": [
+          990,
+          1241,
+          466,
+          -1037,
+          1000,
+          259,
+          -1678,
+          -316,
+          -269,
+          287,
+          -1195,
+          1249,
+          -614,
+          489,
+          -1721,
+          -52,
+          406,
+          2177,
+          -413,
+          -937,
+          -253,
+          -724,
+          -1349,
+          -414
+        ]
+      }
+    }
+  },
+  "groups": {
+    "automatic": {
+      "mean_elapsed": 55.79629166666667,
+      "mean_tests": 4.583333333333333,
+      "n": 24,
+      "retrieval_changed_first_recommendation": 4,
+      "solved": 23,
+      "statuses": {
+        "tracker_automatic": 110
+      },
+      "support": {
+        "automatic": 110
+      },
+      "tokens": 0,
+      "total_tests": 110
+    },
+    "solo": {
+      "mean_elapsed": 76.60541666666667,
+      "mean_tests": 5.25,
+      "n": 24,
+      "retrieval_changed_first_recommendation": 0,
+      "solved": 15,
+      "statuses": {
+        "completed": 126,
+        "timeout": 3
+      },
+      "support": {},
+      "tokens": 131906,
+      "total_tests": 126
+    },
+    "tracker": {
+      "mean_elapsed": 64.16966666666667,
+      "mean_tests": 5.041666666666667,
+      "n": 24,
+      "retrieval_changed_first_recommendation": 0,
+      "solved": 22,
+      "statuses": {
+        "completed": 108,
+        "tracker_forced": 13
+      },
+      "support": {
+        "forced": 13,
+        "model": 108
+      },
+      "tokens": 77415,
+      "total_tests": 121
+    },
+    "tracker_retrieval": {
+      "mean_elapsed": 58.352916666666665,
+      "mean_tests": 4.666666666666667,
+      "n": 24,
+      "retrieval_changed_first_recommendation": 4,
+      "solved": 24,
+      "statuses": {
+        "completed": 102,
+        "tracker_forced": 10
+      },
+      "support": {
+        "forced": 10,
+        "model": 102
+      },
+      "tokens": 75007,
+      "total_tests": 112
+    }
+  },
+  "trials": [
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 145,
+      "count": 0,
+      "duplicates": 0,
+      "elapsed": 90,
+      "first": null,
+      "first_capped": 90,
+      "folder": "9140-automatic",
+      "full": false,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "tested": 6
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.5,
+        "donor": "bank6",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9140,
+      "statuses": {
+        "tracker_automatic": 6
+      },
+      "support": {
+        "automatic": 6
+      },
+      "tests": 6,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 145,
+      "count": 0,
+      "duplicates": 0,
+      "elapsed": 90,
+      "first": null,
+      "first_capped": 90,
+      "folder": "9140-solo",
+      "full": false,
+      "median_decision_seconds": 6.635999999999999,
+      "outcomes": {
+        "tested": 6
+      },
+      "reserved": 7127,
+      "retrieval": {
+        "cosine": 0.5,
+        "donor": "bank6",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9140,
+      "statuses": {
+        "completed": 6
+      },
+      "support": {},
+      "tests": 6,
+      "tokens": 7127,
+      "usage": {
+        "cached": 0,
+        "input": 2681,
+        "output": 4446
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 145,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 76.734,
+      "first": 76.734,
+      "first_capped": 76.734,
+      "folder": "9140-tracker",
+      "full": true,
+      "median_decision_seconds": 2.2615,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 3286,
+      "retrieval": {
+        "cosine": 0.5,
+        "donor": "bank6",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9140,
+      "statuses": {
+        "completed": 5,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 5
+      },
+      "tests": 6,
+      "tokens": 3286,
+      "usage": {
+        "cached": 0,
+        "input": 2481,
+        "output": 805
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 145,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 76.647,
+      "first": 76.647,
+      "first_capped": 76.647,
+      "folder": "9140-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 3.2215,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 4276,
+      "retrieval": {
+        "cosine": 0.5,
+        "donor": "bank6",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9140,
+      "statuses": {
+        "completed": 5,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 5
+      },
+      "tests": 6,
+      "tokens": 4276,
+      "usage": {
+        "cached": 0,
+        "input": 2497,
+        "output": 1779
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 46.466,
+      "first": 46.466,
+      "first_capped": 46.466,
+      "folder": "9141-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 3
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 1.0,
+        "donor": "bank7",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9141,
+      "statuses": {
+        "tracker_automatic": 4
+      },
+      "support": {
+        "automatic": 4
+      },
+      "tests": 4,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 83.838,
+      "first": 83.838,
+      "first_capped": 83.838,
+      "folder": "9141-solo",
+      "full": true,
+      "median_decision_seconds": 6.9185,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 6776,
+      "retrieval": {
+        "cosine": 1.0,
+        "donor": "bank7",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9141,
+      "statuses": {
+        "completed": 6
+      },
+      "support": {},
+      "tests": 6,
+      "tokens": 6776,
+      "usage": {
+        "cached": 0,
+        "input": 2657,
+        "output": 4119
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 61.454,
+      "first": 61.454,
+      "first_capped": 61.454,
+      "folder": "9141-tracker",
+      "full": true,
+      "median_decision_seconds": 2.57,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 2628,
+      "retrieval": {
+        "cosine": 1.0,
+        "donor": "bank7",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9141,
+      "statuses": {
+        "completed": 4,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 4
+      },
+      "tests": 5,
+      "tokens": 2628,
+      "usage": {
+        "cached": 0,
+        "input": 1900,
+        "output": 728
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 63.579,
+      "first": 63.579,
+      "first_capped": 63.579,
+      "folder": "9141-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.487,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 3869,
+      "retrieval": {
+        "cosine": 1.0,
+        "donor": "bank7",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9141,
+      "statuses": {
+        "completed": 5
+      },
+      "support": {
+        "model": 5
+      },
+      "tests": 5,
+      "tokens": 3869,
+      "usage": {
+        "cached": 0,
+        "input": 2421,
+        "output": 1448
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 46.613,
+      "first": 46.613,
+      "first_capped": 46.613,
+      "folder": "9142-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 3
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 1.0,
+        "donor": "bank1",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9142,
+      "statuses": {
+        "tracker_automatic": 4
+      },
+      "support": {
+        "automatic": 4
+      },
+      "tests": 4,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 65.92,
+      "first": 65.92,
+      "first_capped": 65.92,
+      "folder": "9142-solo",
+      "full": true,
+      "median_decision_seconds": 4.972,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 4943,
+      "retrieval": {
+        "cosine": 1.0,
+        "donor": "bank1",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9142,
+      "statuses": {
+        "completed": 5
+      },
+      "support": {},
+      "tests": 5,
+      "tokens": 4943,
+      "usage": {
+        "cached": 0,
+        "input": 2172,
+        "output": 2771
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 63.438,
+      "first": 63.438,
+      "first_capped": 63.438,
+      "folder": "9142-tracker",
+      "full": true,
+      "median_decision_seconds": 2.433,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 3287,
+      "retrieval": {
+        "cosine": 1.0,
+        "donor": "bank1",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9142,
+      "statuses": {
+        "completed": 5
+      },
+      "support": {
+        "model": 5
+      },
+      "tests": 5,
+      "tokens": 3287,
+      "usage": {
+        "cached": 0,
+        "input": 2421,
+        "output": 866
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 63.509,
+      "first": 63.509,
+      "first_capped": 63.509,
+      "folder": "9142-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.867,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 3753,
+      "retrieval": {
+        "cosine": 1.0,
+        "donor": "bank1",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9142,
+      "statuses": {
+        "completed": 5
+      },
+      "support": {
+        "model": 5
+      },
+      "tests": 5,
+      "tokens": 3753,
+      "usage": {
+        "cached": 0,
+        "input": 2414,
+        "output": 1339
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 46.496,
+      "first": 46.496,
+      "first_capped": 46.496,
+      "folder": "9143-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 3
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.625,
+        "donor": "bank2",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": true,
+      "seed": 9143,
+      "statuses": {
+        "tracker_automatic": 4
+      },
+      "support": {
+        "automatic": 4
+      },
+      "tests": 4,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 138,
+      "count": 0,
+      "duplicates": 0,
+      "elapsed": 90,
+      "first": null,
+      "first_capped": 90,
+      "folder": "9143-solo",
+      "full": false,
+      "median_decision_seconds": 5.225,
+      "outcomes": {
+        "tested": 6
+      },
+      "reserved": 5863,
+      "retrieval": {
+        "cosine": 0.625,
+        "donor": "bank2",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9143,
+      "statuses": {
+        "completed": 6
+      },
+      "support": {},
+      "tests": 6,
+      "tokens": 5863,
+      "usage": {
+        "cached": 0,
+        "input": 2675,
+        "output": 3188
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 63.748,
+      "first": 63.748,
+      "first_capped": 63.748,
+      "folder": "9143-tracker",
+      "full": true,
+      "median_decision_seconds": 2.432,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 3810,
+      "retrieval": {
+        "cosine": 0.625,
+        "donor": "bank2",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9143,
+      "statuses": {
+        "completed": 5
+      },
+      "support": {
+        "model": 5
+      },
+      "tests": 5,
+      "tokens": 3810,
+      "usage": {
+        "cached": 0,
+        "input": 2468,
+        "output": 1342
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 50.783,
+      "first": 50.783,
+      "first_capped": 50.783,
+      "folder": "9143-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.4560000000000004,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 3
+      },
+      "reserved": 2773,
+      "retrieval": {
+        "cosine": 0.625,
+        "donor": "bank2",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": true,
+      "seed": 9143,
+      "statuses": {
+        "completed": 4
+      },
+      "support": {
+        "model": 4
+      },
+      "tests": 4,
+      "tokens": 2773,
+      "usage": {
+        "cached": 0,
+        "input": 1920,
+        "output": 853
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 145,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 61.513,
+      "first": 61.513,
+      "first_capped": 61.513,
+      "folder": "9144-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.375,
+        "donor": "bank2",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9144,
+      "statuses": {
+        "tracker_automatic": 5
+      },
+      "support": {
+        "automatic": 5
+      },
+      "tests": 5,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 145,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 35.733,
+      "first": 35.733,
+      "first_capped": 35.733,
+      "folder": "9144-solo",
+      "full": true,
+      "median_decision_seconds": 4.206,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 2
+      },
+      "reserved": 2394,
+      "retrieval": {
+        "cosine": 0.375,
+        "donor": "bank2",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9144,
+      "statuses": {
+        "completed": 3
+      },
+      "support": {},
+      "tests": 3,
+      "tokens": 2394,
+      "usage": {
+        "cached": 0,
+        "input": 1268,
+        "output": 1126
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 145,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 61.493,
+      "first": 61.493,
+      "first_capped": 61.493,
+      "folder": "9144-tracker",
+      "full": true,
+      "median_decision_seconds": 2.341,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 3074,
+      "retrieval": {
+        "cosine": 0.375,
+        "donor": "bank2",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9144,
+      "statuses": {
+        "completed": 4,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 4
+      },
+      "tests": 5,
+      "tokens": 3074,
+      "usage": {
+        "cached": 0,
+        "input": 1912,
+        "output": 1162
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 145,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 67.671,
+      "first": 67.671,
+      "first_capped": 67.671,
+      "folder": "9144-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.899,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 4074,
+      "retrieval": {
+        "cosine": 0.375,
+        "donor": "bank2",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9144,
+      "statuses": {
+        "completed": 5
+      },
+      "support": {
+        "model": 5
+      },
+      "tests": 5,
+      "tokens": 4074,
+      "usage": {
+        "cached": 0,
+        "input": 2487,
+        "output": 1587
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 76.595,
+      "first": 76.595,
+      "first_capped": 76.595,
+      "folder": "9145-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.125,
+        "donor": "bank4",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9145,
+      "statuses": {
+        "tracker_automatic": 6
+      },
+      "support": {
+        "automatic": 6
+      },
+      "tests": 6,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 139,
+      "count": 0,
+      "duplicates": 0,
+      "elapsed": 90,
+      "first": null,
+      "first_capped": 90,
+      "folder": "9145-solo",
+      "full": false,
+      "median_decision_seconds": 6.6405,
+      "outcomes": {
+        "invalid_reply": 1,
+        "tested": 5
+      },
+      "reserved": 7893,
+      "retrieval": {
+        "cosine": 0.125,
+        "donor": "bank4",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9145,
+      "statuses": {
+        "completed": 5,
+        "timeout": 1
+      },
+      "support": {},
+      "tests": 5,
+      "tokens": 5393,
+      "usage": {
+        "cached": 0,
+        "input": 2197,
+        "output": 3196
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 76.507,
+      "first": 76.507,
+      "first_capped": 76.507,
+      "folder": "9145-tracker",
+      "full": true,
+      "median_decision_seconds": 2.0095,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 3315,
+      "retrieval": {
+        "cosine": 0.125,
+        "donor": "bank4",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9145,
+      "statuses": {
+        "completed": 5,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 5
+      },
+      "tests": 6,
+      "tokens": 3315,
+      "usage": {
+        "cached": 0,
+        "input": 2463,
+        "output": 852
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 76.479,
+      "first": 76.479,
+      "first_capped": 76.479,
+      "folder": "9145-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 1.998,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 3574,
+      "retrieval": {
+        "cosine": 0.125,
+        "donor": "bank4",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9145,
+      "statuses": {
+        "completed": 5,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 5
+      },
+      "tests": 6,
+      "tokens": 3574,
+      "usage": {
+        "cached": 0,
+        "input": 2456,
+        "output": 1118
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 31.489,
+      "first": 31.489,
+      "first_capped": 31.489,
+      "folder": "9146-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 2
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.75,
+        "donor": "bank4",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9146,
+      "statuses": {
+        "tracker_automatic": 3
+      },
+      "support": {
+        "automatic": 3
+      },
+      "tests": 3,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 86.405,
+      "first": 86.405,
+      "first_capped": 86.405,
+      "folder": "9146-solo",
+      "full": true,
+      "median_decision_seconds": 7.0615000000000006,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 7180,
+      "retrieval": {
+        "cosine": 0.75,
+        "donor": "bank4",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9146,
+      "statuses": {
+        "completed": 6
+      },
+      "support": {},
+      "tests": 6,
+      "tokens": 7180,
+      "usage": {
+        "cached": 0,
+        "input": 2657,
+        "output": 4523
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 76.479,
+      "first": 76.479,
+      "first_capped": 76.479,
+      "folder": "9146-tracker",
+      "full": true,
+      "median_decision_seconds": 2.4370000000000003,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 3509,
+      "retrieval": {
+        "cosine": 0.75,
+        "donor": "bank4",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9146,
+      "statuses": {
+        "completed": 5,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 5
+      },
+      "tests": 6,
+      "tokens": 3509,
+      "usage": {
+        "cached": 0,
+        "input": 2430,
+        "output": 1079
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 33.358,
+      "first": 33.358,
+      "first_capped": 33.358,
+      "folder": "9146-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.249,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 2
+      },
+      "reserved": 1831,
+      "retrieval": {
+        "cosine": 0.75,
+        "donor": "bank4",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9146,
+      "statuses": {
+        "completed": 3
+      },
+      "support": {
+        "model": 3
+      },
+      "tests": 3,
+      "tokens": 1831,
+      "usage": {
+        "cached": 0,
+        "input": 1364,
+        "output": 467
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 145,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 61.423,
+      "first": 61.423,
+      "first_capped": 61.423,
+      "folder": "9147-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.25,
+        "donor": "bank6",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9147,
+      "statuses": {
+        "tracker_automatic": 5
+      },
+      "support": {
+        "automatic": 5
+      },
+      "tests": 5,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 145,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 84.09,
+      "first": 84.09,
+      "first_capped": 84.09,
+      "folder": "9147-solo",
+      "full": true,
+      "median_decision_seconds": 6.41,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 6709,
+      "retrieval": {
+        "cosine": 0.25,
+        "donor": "bank6",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9147,
+      "statuses": {
+        "completed": 6
+      },
+      "support": {},
+      "tests": 6,
+      "tokens": 6709,
+      "usage": {
+        "cached": 0,
+        "input": 2693,
+        "output": 4016
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 145,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 49.393,
+      "first": 49.393,
+      "first_capped": 49.393,
+      "folder": "9147-tracker",
+      "full": true,
+      "median_decision_seconds": 3.0435,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 3
+      },
+      "reserved": 3217,
+      "retrieval": {
+        "cosine": 0.25,
+        "donor": "bank6",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9147,
+      "statuses": {
+        "completed": 4
+      },
+      "support": {
+        "model": 4
+      },
+      "tests": 4,
+      "tokens": 3217,
+      "usage": {
+        "cached": 0,
+        "input": 1972,
+        "output": 1245
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 145,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 61.512,
+      "first": 61.512,
+      "first_capped": 61.512,
+      "folder": "9147-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.771,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 2901,
+      "retrieval": {
+        "cosine": 0.25,
+        "donor": "bank6",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9147,
+      "statuses": {
+        "completed": 4,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 4
+      },
+      "tests": 5,
+      "tokens": 2901,
+      "usage": {
+        "cached": 0,
+        "input": 1972,
+        "output": 929
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 61.543,
+      "first": 61.543,
+      "first_capped": 61.543,
+      "folder": "9148-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.875,
+        "donor": "bank7",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9148,
+      "statuses": {
+        "tracker_automatic": 5
+      },
+      "support": {
+        "automatic": 5
+      },
+      "tests": 5,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 54.216,
+      "first": 54.216,
+      "first_capped": 54.216,
+      "folder": "9148-solo",
+      "full": true,
+      "median_decision_seconds": 4.633,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 3
+      },
+      "reserved": 3597,
+      "retrieval": {
+        "cosine": 0.875,
+        "donor": "bank7",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9148,
+      "statuses": {
+        "completed": 4
+      },
+      "support": {},
+      "tests": 4,
+      "tokens": 3597,
+      "usage": {
+        "cached": 0,
+        "input": 1708,
+        "output": 1889
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 61.475,
+      "first": 61.475,
+      "first_capped": 61.475,
+      "folder": "9148-tracker",
+      "full": true,
+      "median_decision_seconds": 2.577,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 3584,
+      "retrieval": {
+        "cosine": 0.875,
+        "donor": "bank7",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9148,
+      "statuses": {
+        "completed": 4,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 4
+      },
+      "tests": 5,
+      "tokens": 3584,
+      "usage": {
+        "cached": 0,
+        "input": 1960,
+        "output": 1624
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 61.45,
+      "first": 61.45,
+      "first_capped": 61.45,
+      "folder": "9148-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.615,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 3315,
+      "retrieval": {
+        "cosine": 0.875,
+        "donor": "bank7",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9148,
+      "statuses": {
+        "completed": 4,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 4
+      },
+      "tests": 5,
+      "tokens": 3315,
+      "usage": {
+        "cached": 0,
+        "input": 1960,
+        "output": 1355
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 61.469,
+      "first": 61.469,
+      "first_capped": 61.469,
+      "folder": "9149-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.25,
+        "donor": "bank6",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9149,
+      "statuses": {
+        "tracker_automatic": 5
+      },
+      "support": {
+        "automatic": 5
+      },
+      "tests": 5,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 124,
+      "count": 0,
+      "duplicates": 0,
+      "elapsed": 90,
+      "first": null,
+      "first_capped": 90,
+      "folder": "9149-solo",
+      "full": false,
+      "median_decision_seconds": 8.533999999999999,
+      "outcomes": {
+        "invalid_reply": 1,
+        "tested": 5
+      },
+      "reserved": 8451,
+      "retrieval": {
+        "cosine": 0.25,
+        "donor": "bank6",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9149,
+      "statuses": {
+        "completed": 5,
+        "timeout": 1
+      },
+      "support": {},
+      "tests": 5,
+      "tokens": 5951,
+      "usage": {
+        "cached": 0,
+        "input": 2202,
+        "output": 3749
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 63.539,
+      "first": 63.539,
+      "first_capped": 63.539,
+      "folder": "9149-tracker",
+      "full": true,
+      "median_decision_seconds": 2.399,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 3241,
+      "retrieval": {
+        "cosine": 0.25,
+        "donor": "bank6",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9149,
+      "statuses": {
+        "completed": 5
+      },
+      "support": {
+        "model": 5
+      },
+      "tests": 5,
+      "tokens": 3241,
+      "usage": {
+        "cached": 0,
+        "input": 2460,
+        "output": 781
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 63.808,
+      "first": 63.808,
+      "first_capped": 63.808,
+      "folder": "9149-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.604,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 3528,
+      "retrieval": {
+        "cosine": 0.25,
+        "donor": "bank6",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9149,
+      "statuses": {
+        "completed": 5
+      },
+      "support": {
+        "model": 5
+      },
+      "tests": 5,
+      "tokens": 3528,
+      "usage": {
+        "cached": 0,
+        "input": 2475,
+        "output": 1053
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 76.485,
+      "first": 76.485,
+      "first_capped": 76.485,
+      "folder": "9150-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.375,
+        "donor": "bank1",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": true,
+      "seed": 9150,
+      "statuses": {
+        "tracker_automatic": 6
+      },
+      "support": {
+        "automatic": 6
+      },
+      "tests": 6,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 67.864,
+      "first": 67.864,
+      "first_capped": 67.864,
+      "folder": "9150-solo",
+      "full": true,
+      "median_decision_seconds": 4.699,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 4841,
+      "retrieval": {
+        "cosine": 0.375,
+        "donor": "bank1",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9150,
+      "statuses": {
+        "completed": 5
+      },
+      "support": {},
+      "tests": 5,
+      "tokens": 4841,
+      "usage": {
+        "cached": 0,
+        "input": 2197,
+        "output": 2644
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 139,
+      "count": 0,
+      "duplicates": 0,
+      "elapsed": 90,
+      "first": null,
+      "first_capped": 90,
+      "folder": "9150-tracker",
+      "full": false,
+      "median_decision_seconds": 2.882,
+      "outcomes": {
+        "tested": 6
+      },
+      "reserved": 4596,
+      "retrieval": {
+        "cosine": 0.375,
+        "donor": "bank1",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9150,
+      "statuses": {
+        "completed": 6
+      },
+      "support": {
+        "model": 6
+      },
+      "tests": 6,
+      "tokens": 4596,
+      "usage": {
+        "cached": 0,
+        "input": 3025,
+        "output": 1571
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 76.456,
+      "first": 76.456,
+      "first_capped": 76.456,
+      "folder": "9150-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.2439999999999998,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 3401,
+      "retrieval": {
+        "cosine": 0.375,
+        "donor": "bank1",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": true,
+      "seed": 9150,
+      "statuses": {
+        "completed": 5,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 5
+      },
+      "tests": 6,
+      "tokens": 3401,
+      "usage": {
+        "cached": 0,
+        "input": 2439,
+        "output": 962
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 46.412,
+      "first": 46.412,
+      "first_capped": 46.412,
+      "folder": "9151-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 3
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.125,
+        "donor": "bank1",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9151,
+      "statuses": {
+        "tracker_automatic": 4
+      },
+      "support": {
+        "automatic": 4
+      },
+      "tests": 4,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 72.824,
+      "first": 72.824,
+      "first_capped": 72.824,
+      "folder": "9151-solo",
+      "full": true,
+      "median_decision_seconds": 4.794,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 5587,
+      "retrieval": {
+        "cosine": 0.125,
+        "donor": "bank1",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9151,
+      "statuses": {
+        "completed": 5
+      },
+      "support": {},
+      "tests": 5,
+      "tokens": 5587,
+      "usage": {
+        "cached": 0,
+        "input": 2207,
+        "output": 3380
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 61.498,
+      "first": 61.498,
+      "first_capped": 61.498,
+      "folder": "9151-tracker",
+      "full": true,
+      "median_decision_seconds": 2.608,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 2841,
+      "retrieval": {
+        "cosine": 0.125,
+        "donor": "bank1",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9151,
+      "statuses": {
+        "completed": 4,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 4
+      },
+      "tests": 5,
+      "tokens": 2841,
+      "usage": {
+        "cached": 0,
+        "input": 1928,
+        "output": 913
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 76.432,
+      "first": 76.432,
+      "first_capped": 76.432,
+      "folder": "9151-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.794,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 4090,
+      "retrieval": {
+        "cosine": 0.125,
+        "donor": "bank1",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9151,
+      "statuses": {
+        "completed": 5,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 5
+      },
+      "tests": 6,
+      "tokens": 4090,
+      "usage": {
+        "cached": 0,
+        "input": 2448,
+        "output": 1642
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 16.544,
+      "first": 16.544,
+      "first_capped": 16.544,
+      "folder": "9152-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 1
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.75,
+        "donor": "bank1",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9152,
+      "statuses": {
+        "tracker_automatic": 2
+      },
+      "support": {
+        "automatic": 2
+      },
+      "tests": 2,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 36.156,
+      "first": 36.156,
+      "first_capped": 36.156,
+      "folder": "9152-solo",
+      "full": true,
+      "median_decision_seconds": 4.082,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 2
+      },
+      "reserved": 2334,
+      "retrieval": {
+        "cosine": 0.75,
+        "donor": "bank1",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9152,
+      "statuses": {
+        "completed": 3
+      },
+      "support": {},
+      "tests": 3,
+      "tokens": 2334,
+      "usage": {
+        "cached": 0,
+        "input": 1259,
+        "output": 1075
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 33.232,
+      "first": 33.232,
+      "first_capped": 33.232,
+      "folder": "9152-tracker",
+      "full": true,
+      "median_decision_seconds": 1.937,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 2
+      },
+      "reserved": 1855,
+      "retrieval": {
+        "cosine": 0.75,
+        "donor": "bank1",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9152,
+      "statuses": {
+        "completed": 3
+      },
+      "support": {
+        "model": 3
+      },
+      "tests": 3,
+      "tokens": 1855,
+      "usage": {
+        "cached": 0,
+        "input": 1370,
+        "output": 485
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 19.99,
+      "first": 19.99,
+      "first_capped": 19.99,
+      "folder": "9152-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.7885,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 1
+      },
+      "reserved": 1241,
+      "retrieval": {
+        "cosine": 0.75,
+        "donor": "bank1",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9152,
+      "statuses": {
+        "completed": 2
+      },
+      "support": {
+        "model": 2
+      },
+      "tests": 2,
+      "tokens": 1241,
+      "usage": {
+        "cached": 0,
+        "input": 897,
+        "output": 344
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 76.508,
+      "first": 76.508,
+      "first_capped": 76.508,
+      "folder": "9153-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.25,
+        "donor": "bank3",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9153,
+      "statuses": {
+        "tracker_automatic": 6
+      },
+      "support": {
+        "automatic": 6
+      },
+      "tests": 6,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 84.834,
+      "first": 84.834,
+      "first_capped": 84.834,
+      "folder": "9153-solo",
+      "full": true,
+      "median_decision_seconds": 6.513,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 6463,
+      "retrieval": {
+        "cosine": 0.25,
+        "donor": "bank3",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9153,
+      "statuses": {
+        "completed": 6
+      },
+      "support": {},
+      "tests": 6,
+      "tokens": 6463,
+      "usage": {
+        "cached": 0,
+        "input": 2693,
+        "output": 3770
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 76.502,
+      "first": 76.502,
+      "first_capped": 76.502,
+      "folder": "9153-tracker",
+      "full": true,
+      "median_decision_seconds": 2.0404999999999998,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 3282,
+      "retrieval": {
+        "cosine": 0.25,
+        "donor": "bank3",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9153,
+      "statuses": {
+        "completed": 5,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 5
+      },
+      "tests": 6,
+      "tokens": 3282,
+      "usage": {
+        "cached": 0,
+        "input": 2459,
+        "output": 823
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 76.469,
+      "first": 76.469,
+      "first_capped": 76.469,
+      "folder": "9153-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.5355,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 3771,
+      "retrieval": {
+        "cosine": 0.25,
+        "donor": "bank3",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9153,
+      "statuses": {
+        "completed": 5,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 5
+      },
+      "tests": 6,
+      "tokens": 3771,
+      "usage": {
+        "cached": 0,
+        "input": 2475,
+        "output": 1296
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 61.468,
+      "first": 61.468,
+      "first_capped": 61.468,
+      "folder": "9154-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.125,
+        "donor": "bank3",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9154,
+      "statuses": {
+        "tracker_automatic": 5
+      },
+      "support": {
+        "automatic": 5
+      },
+      "tests": 5,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 123,
+      "count": 0,
+      "duplicates": 0,
+      "elapsed": 90,
+      "first": null,
+      "first_capped": 90,
+      "folder": "9154-solo",
+      "full": false,
+      "median_decision_seconds": 6.776999999999999,
+      "outcomes": {
+        "tested": 6
+      },
+      "reserved": 6907,
+      "retrieval": {
+        "cosine": 0.125,
+        "donor": "bank3",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9154,
+      "statuses": {
+        "completed": 6
+      },
+      "support": {},
+      "tests": 6,
+      "tokens": 6907,
+      "usage": {
+        "cached": 0,
+        "input": 2699,
+        "output": 4208
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 63.463,
+      "first": 63.463,
+      "first_capped": 63.463,
+      "folder": "9154-tracker",
+      "full": true,
+      "median_decision_seconds": 3.63,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 3916,
+      "retrieval": {
+        "cosine": 0.125,
+        "donor": "bank3",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9154,
+      "statuses": {
+        "completed": 5
+      },
+      "support": {
+        "model": 5
+      },
+      "tests": 5,
+      "tokens": 3916,
+      "usage": {
+        "cached": 0,
+        "input": 2464,
+        "output": 1452
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 34.377,
+      "first": 34.377,
+      "first_capped": 34.377,
+      "folder": "9154-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.894,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 2
+      },
+      "reserved": 2195,
+      "retrieval": {
+        "cosine": 0.125,
+        "donor": "bank3",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9154,
+      "statuses": {
+        "completed": 3
+      },
+      "support": {
+        "model": 3
+      },
+      "tests": 3,
+      "tokens": 2195,
+      "usage": {
+        "cached": 0,
+        "input": 1385,
+        "output": 810
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 46.491,
+      "first": 46.491,
+      "first_capped": 46.491,
+      "folder": "9155-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 3
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 1.0,
+        "donor": "bank4",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9155,
+      "statuses": {
+        "tracker_automatic": 4
+      },
+      "support": {
+        "automatic": 4
+      },
+      "tests": 4,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 49.842,
+      "first": 49.842,
+      "first_capped": 49.842,
+      "folder": "9155-solo",
+      "full": true,
+      "median_decision_seconds": 3.686,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 3
+      },
+      "reserved": 3422,
+      "retrieval": {
+        "cosine": 1.0,
+        "donor": "bank4",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9155,
+      "statuses": {
+        "completed": 4
+      },
+      "support": {},
+      "tests": 4,
+      "tokens": 3422,
+      "usage": {
+        "cached": 0,
+        "input": 1696,
+        "output": 1726
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 61.439,
+      "first": 61.439,
+      "first_capped": 61.439,
+      "folder": "9155-tracker",
+      "full": true,
+      "median_decision_seconds": 2.44,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 2930,
+      "retrieval": {
+        "cosine": 1.0,
+        "donor": "bank4",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9155,
+      "statuses": {
+        "completed": 4,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 4
+      },
+      "tests": 5,
+      "tokens": 2930,
+      "usage": {
+        "cached": 0,
+        "input": 1965,
+        "output": 965
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 50.78,
+      "first": 50.78,
+      "first_capped": 50.78,
+      "folder": "9155-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.8815,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 3
+      },
+      "reserved": 2878,
+      "retrieval": {
+        "cosine": 1.0,
+        "donor": "bank4",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9155,
+      "statuses": {
+        "completed": 4
+      },
+      "support": {
+        "model": 4
+      },
+      "tests": 4,
+      "tokens": 2878,
+      "usage": {
+        "cached": 0,
+        "input": 1900,
+        "output": 978
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 61.417,
+      "first": 61.417,
+      "first_capped": 61.417,
+      "folder": "9156-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.875,
+        "donor": "bank5",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9156,
+      "statuses": {
+        "tracker_automatic": 5
+      },
+      "support": {
+        "automatic": 5
+      },
+      "tests": 5,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 122,
+      "count": 0,
+      "duplicates": 0,
+      "elapsed": 90,
+      "first": null,
+      "first_capped": 90,
+      "folder": "9156-solo",
+      "full": false,
+      "median_decision_seconds": 5.614,
+      "outcomes": {
+        "tested": 6
+      },
+      "reserved": 6035,
+      "retrieval": {
+        "cosine": 0.875,
+        "donor": "bank5",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9156,
+      "statuses": {
+        "completed": 6
+      },
+      "support": {},
+      "tests": 6,
+      "tokens": 6035,
+      "usage": {
+        "cached": 0,
+        "input": 2663,
+        "output": 3372
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 61.47,
+      "first": 61.47,
+      "first_capped": 61.47,
+      "folder": "9156-tracker",
+      "full": true,
+      "median_decision_seconds": 2.531,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 3004,
+      "retrieval": {
+        "cosine": 0.875,
+        "donor": "bank5",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9156,
+      "statuses": {
+        "completed": 4,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 4
+      },
+      "tests": 5,
+      "tokens": 3004,
+      "usage": {
+        "cached": 0,
+        "input": 1912,
+        "output": 1092
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 61.483,
+      "first": 61.483,
+      "first_capped": 61.483,
+      "folder": "9156-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.572,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 3410,
+      "retrieval": {
+        "cosine": 0.875,
+        "donor": "bank5",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9156,
+      "statuses": {
+        "completed": 4,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 4
+      },
+      "tests": 5,
+      "tokens": 3410,
+      "usage": {
+        "cached": 0,
+        "input": 1953,
+        "output": 1457
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 145,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 61.463,
+      "first": 61.463,
+      "first_capped": 61.463,
+      "folder": "9157-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.75,
+        "donor": "bank8",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": true,
+      "seed": 9157,
+      "statuses": {
+        "tracker_automatic": 5
+      },
+      "support": {
+        "automatic": 5
+      },
+      "tests": 5,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 144,
+      "count": 0,
+      "duplicates": 0,
+      "elapsed": 90,
+      "first": null,
+      "first_capped": 90,
+      "folder": "9157-solo",
+      "full": false,
+      "median_decision_seconds": 5.102,
+      "outcomes": {
+        "tested": 6
+      },
+      "reserved": 5707,
+      "retrieval": {
+        "cosine": 0.75,
+        "donor": "bank8",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9157,
+      "statuses": {
+        "completed": 6
+      },
+      "support": {},
+      "tests": 6,
+      "tokens": 5707,
+      "usage": {
+        "cached": 0,
+        "input": 2657,
+        "output": 3050
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 145,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 18.476,
+      "first": 18.476,
+      "first_capped": 18.476,
+      "folder": "9157-tracker",
+      "full": true,
+      "median_decision_seconds": 2.218,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 1
+      },
+      "reserved": 1152,
+      "retrieval": {
+        "cosine": 0.75,
+        "donor": "bank8",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9157,
+      "statuses": {
+        "completed": 2
+      },
+      "support": {
+        "model": 2
+      },
+      "tests": 2,
+      "tokens": 1152,
+      "usage": {
+        "cached": 0,
+        "input": 893,
+        "output": 259
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 145,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 64.022,
+      "first": 64.022,
+      "first_capped": 64.022,
+      "folder": "9157-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.422,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 3329,
+      "retrieval": {
+        "cosine": 0.75,
+        "donor": "bank8",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": true,
+      "seed": 9157,
+      "statuses": {
+        "completed": 5
+      },
+      "support": {
+        "model": 5
+      },
+      "tests": 5,
+      "tokens": 3329,
+      "usage": {
+        "cached": 0,
+        "input": 2415,
+        "output": 914
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 46.454,
+      "first": 46.454,
+      "first_capped": 46.454,
+      "folder": "9158-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 3
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.625,
+        "donor": "bank7",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9158,
+      "statuses": {
+        "tracker_automatic": 4
+      },
+      "support": {
+        "automatic": 4
+      },
+      "tests": 4,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 70.21,
+      "first": 70.21,
+      "first_capped": 70.21,
+      "folder": "9158-solo",
+      "full": true,
+      "median_decision_seconds": 5.859,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 4981,
+      "retrieval": {
+        "cosine": 0.625,
+        "donor": "bank7",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9158,
+      "statuses": {
+        "completed": 5
+      },
+      "support": {},
+      "tests": 5,
+      "tokens": 4981,
+      "usage": {
+        "cached": 0,
+        "input": 2187,
+        "output": 2794
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 50.671,
+      "first": 50.671,
+      "first_capped": 50.671,
+      "folder": "9158-tracker",
+      "full": true,
+      "median_decision_seconds": 3.16,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 3
+      },
+      "reserved": 2942,
+      "retrieval": {
+        "cosine": 0.625,
+        "donor": "bank7",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9158,
+      "statuses": {
+        "completed": 4
+      },
+      "support": {
+        "model": 4
+      },
+      "tests": 4,
+      "tokens": 2942,
+      "usage": {
+        "cached": 0,
+        "input": 1938,
+        "output": 1004
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 49.065,
+      "first": 49.065,
+      "first_capped": 49.065,
+      "folder": "9158-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.623,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 3
+      },
+      "reserved": 2529,
+      "retrieval": {
+        "cosine": 0.625,
+        "donor": "bank7",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9158,
+      "statuses": {
+        "completed": 4
+      },
+      "support": {
+        "model": 4
+      },
+      "tests": 4,
+      "tokens": 2529,
+      "usage": {
+        "cached": 0,
+        "input": 1897,
+        "output": 632
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 31.412,
+      "first": 31.412,
+      "first_capped": 31.412,
+      "folder": "9159-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 2
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.875,
+        "donor": "bank1",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9159,
+      "statuses": {
+        "tracker_automatic": 3
+      },
+      "support": {
+        "automatic": 3
+      },
+      "tests": 3,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 85.838,
+      "first": 85.838,
+      "first_capped": 85.838,
+      "folder": "9159-solo",
+      "full": true,
+      "median_decision_seconds": 4.6145,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 5706,
+      "retrieval": {
+        "cosine": 0.875,
+        "donor": "bank1",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9159,
+      "statuses": {
+        "completed": 6
+      },
+      "support": {},
+      "tests": 6,
+      "tokens": 5706,
+      "usage": {
+        "cached": 0,
+        "input": 2663,
+        "output": 3043
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 61.461,
+      "first": 61.461,
+      "first_capped": 61.461,
+      "folder": "9159-tracker",
+      "full": true,
+      "median_decision_seconds": 2.354,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 2756,
+      "retrieval": {
+        "cosine": 0.875,
+        "donor": "bank1",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9159,
+      "statuses": {
+        "completed": 4,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 4
+      },
+      "tests": 5,
+      "tokens": 2756,
+      "usage": {
+        "cached": 0,
+        "input": 1920,
+        "output": 836
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 33.526,
+      "first": 33.526,
+      "first_capped": 33.526,
+      "folder": "9159-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.103,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 2
+      },
+      "reserved": 1819,
+      "retrieval": {
+        "cosine": 0.875,
+        "donor": "bank1",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9159,
+      "statuses": {
+        "completed": 3
+      },
+      "support": {
+        "model": 3
+      },
+      "tests": 3,
+      "tokens": 1819,
+      "usage": {
+        "cached": 0,
+        "input": 1367,
+        "output": 452
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 46.501,
+      "first": 46.501,
+      "first_capped": 46.501,
+      "folder": "9160-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 3
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.375,
+        "donor": "bank1",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9160,
+      "statuses": {
+        "tracker_automatic": 4
+      },
+      "support": {
+        "automatic": 4
+      },
+      "tests": 4,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 68.258,
+      "first": 68.258,
+      "first_capped": 68.258,
+      "folder": "9160-solo",
+      "full": true,
+      "median_decision_seconds": 5.18,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 4664,
+      "retrieval": {
+        "cosine": 0.375,
+        "donor": "bank1",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9160,
+      "statuses": {
+        "completed": 5
+      },
+      "support": {},
+      "tests": 5,
+      "tokens": 4664,
+      "usage": {
+        "cached": 0,
+        "input": 2197,
+        "output": 2467
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 64.768,
+      "first": 64.768,
+      "first_capped": 64.768,
+      "folder": "9160-tracker",
+      "full": true,
+      "median_decision_seconds": 2.405,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 3348,
+      "retrieval": {
+        "cosine": 0.375,
+        "donor": "bank1",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9160,
+      "statuses": {
+        "completed": 5
+      },
+      "support": {
+        "model": 5
+      },
+      "tests": 5,
+      "tokens": 3348,
+      "usage": {
+        "cached": 0,
+        "input": 2446,
+        "output": 902
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 52.46,
+      "first": 52.46,
+      "first_capped": 52.46,
+      "folder": "9160-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.3945,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 3
+      },
+      "reserved": 3095,
+      "retrieval": {
+        "cosine": 0.375,
+        "donor": "bank1",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9160,
+      "statuses": {
+        "completed": 4
+      },
+      "support": {
+        "model": 4
+      },
+      "tests": 4,
+      "tokens": 3095,
+      "usage": {
+        "cached": 0,
+        "input": 1928,
+        "output": 1167
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 46.415,
+      "first": 46.415,
+      "first_capped": 46.415,
+      "folder": "9161-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 3
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.5,
+        "donor": "bank4",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9161,
+      "statuses": {
+        "tracker_automatic": 4
+      },
+      "support": {
+        "automatic": 4
+      },
+      "tests": 4,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 82.502,
+      "first": 82.502,
+      "first_capped": 82.502,
+      "folder": "9161-solo",
+      "full": true,
+      "median_decision_seconds": 6.3085,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 6712,
+      "retrieval": {
+        "cosine": 0.5,
+        "donor": "bank4",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9161,
+      "statuses": {
+        "completed": 6
+      },
+      "support": {},
+      "tests": 6,
+      "tokens": 6712,
+      "usage": {
+        "cached": 0,
+        "input": 2669,
+        "output": 4043
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 76.42,
+      "first": 76.42,
+      "first_capped": 76.42,
+      "folder": "9161-tracker",
+      "full": true,
+      "median_decision_seconds": 2.466,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 3353,
+      "retrieval": {
+        "cosine": 0.5,
+        "donor": "bank4",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9161,
+      "statuses": {
+        "completed": 5,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 5
+      },
+      "tests": 6,
+      "tokens": 3353,
+      "usage": {
+        "cached": 0,
+        "input": 2448,
+        "output": 905
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 48.715,
+      "first": 48.715,
+      "first_capped": 48.715,
+      "folder": "9161-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.4055,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 3
+      },
+      "reserved": 2629,
+      "retrieval": {
+        "cosine": 0.5,
+        "donor": "bank4",
+        "overlap": 2,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9161,
+      "statuses": {
+        "completed": 4
+      },
+      "support": {
+        "model": 4
+      },
+      "tests": 4,
+      "tokens": 2629,
+      "usage": {
+        "cached": 0,
+        "input": 1916,
+        "output": 713
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 61.467,
+      "first": 61.467,
+      "first_capped": 61.467,
+      "folder": "9162-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.5,
+        "donor": "bank3",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": true,
+      "seed": 9162,
+      "statuses": {
+        "tracker_automatic": 5
+      },
+      "support": {
+        "automatic": 5
+      },
+      "tests": 5,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 138,
+      "count": 0,
+      "duplicates": 0,
+      "elapsed": 90,
+      "first": null,
+      "first_capped": 90,
+      "folder": "9162-solo",
+      "full": false,
+      "median_decision_seconds": 8.118,
+      "outcomes": {
+        "invalid_reply": 1,
+        "tested": 5
+      },
+      "reserved": 8766,
+      "retrieval": {
+        "cosine": 0.5,
+        "donor": "bank3",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9162,
+      "statuses": {
+        "completed": 5,
+        "timeout": 1
+      },
+      "support": {},
+      "tests": 5,
+      "tokens": 6266,
+      "usage": {
+        "cached": 0,
+        "input": 2192,
+        "output": 4074
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 139,
+      "count": 0,
+      "duplicates": 0,
+      "elapsed": 90,
+      "first": null,
+      "first_capped": 90,
+      "folder": "9162-tracker",
+      "full": false,
+      "median_decision_seconds": 2.666,
+      "outcomes": {
+        "tested": 6
+      },
+      "reserved": 4302,
+      "retrieval": {
+        "cosine": 0.5,
+        "donor": "bank3",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9162,
+      "statuses": {
+        "completed": 6
+      },
+      "support": {
+        "model": 6
+      },
+      "tests": 6,
+      "tokens": 4302,
+      "usage": {
+        "cached": 0,
+        "input": 2981,
+        "output": 1321
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 139,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 61.453,
+      "first": 61.453,
+      "first_capped": 61.453,
+      "folder": "9162-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.069,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 4
+      },
+      "reserved": 2953,
+      "retrieval": {
+        "cosine": 0.5,
+        "donor": "bank3",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": true,
+      "seed": 9162,
+      "statuses": {
+        "completed": 4,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 4
+      },
+      "tests": 5,
+      "tokens": 2953,
+      "usage": {
+        "cached": 0,
+        "input": 1900,
+        "output": 1053
+      }
+    },
+    {
+      "arm": "automatic",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 76.467,
+      "first": 76.467,
+      "first_capped": 76.467,
+      "folder": "9163-automatic",
+      "full": true,
+      "median_decision_seconds": 0.0,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 0,
+      "retrieval": {
+        "cosine": 0.625,
+        "donor": "bank5",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9163,
+      "statuses": {
+        "tracker_automatic": 6
+      },
+      "support": {
+        "automatic": 6
+      },
+      "tests": 6,
+      "tokens": 0,
+      "usage": {}
+    },
+    {
+      "arm": "solo",
+      "candidate_eliminations": 124,
+      "count": 0,
+      "duplicates": 0,
+      "elapsed": 90,
+      "first": null,
+      "first_capped": 90,
+      "folder": "9163-solo",
+      "full": false,
+      "median_decision_seconds": 5.269,
+      "outcomes": {
+        "tested": 6
+      },
+      "reserved": 6348,
+      "retrieval": {
+        "cosine": 0.625,
+        "donor": "bank5",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9163,
+      "statuses": {
+        "completed": 6
+      },
+      "support": {},
+      "tests": 6,
+      "tokens": 6348,
+      "usage": {
+        "cached": 0,
+        "input": 2675,
+        "output": 3673
+      }
+    },
+    {
+      "arm": "tracker",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 76.412,
+      "first": 76.412,
+      "first_capped": 76.412,
+      "folder": "9163-tracker",
+      "full": true,
+      "median_decision_seconds": 2.3209999999999997,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 4187,
+      "retrieval": {
+        "cosine": 0.625,
+        "donor": "bank5",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": null,
+      "seed": 9163,
+      "statuses": {
+        "completed": 5,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 5
+      },
+      "tests": 6,
+      "tokens": 4187,
+      "usage": {
+        "cached": 0,
+        "input": 2510,
+        "output": 1677
+      }
+    },
+    {
+      "arm": "tracker_retrieval",
+      "candidate_eliminations": 124,
+      "count": 1,
+      "duplicates": 0,
+      "elapsed": 76.446,
+      "first": 76.446,
+      "first_capped": 76.446,
+      "folder": "9163-tracker_retrieval",
+      "full": true,
+      "median_decision_seconds": 2.48,
+      "outcomes": {
+        "delivered": 1,
+        "tested": 5
+      },
+      "reserved": 3773,
+      "retrieval": {
+        "cosine": 0.625,
+        "donor": "bank5",
+        "overlap": 0,
+        "shown": false
+      },
+      "retrieval_changed_first_recommendation": false,
+      "seed": 9163,
+      "statuses": {
+        "completed": 5,
+        "tracker_forced": 1
+      },
+      "support": {
+        "forced": 1,
+        "model": 5
+      },
+      "tests": 6,
+      "tokens": 3773,
+      "usage": {
+        "cached": 0,
+        "input": 2510,
+        "output": 1263
+      }
+    }
+  ]
+}
