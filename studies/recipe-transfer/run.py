@@ -93,7 +93,8 @@ def episode(root, server, lane, case, args, material, fixture):
         expected = {trial["orders"][id]["food"]: 1 for id in trace["done"]}
         if len(join) != 1 or stock != expected:
             raise ValueError("Server inventory or player join disagrees with the trace")
-        if not trial["scripted"] and not any(row["decision"]["status"] == "completed" for row in trace["history"]):
+        expected_status = "tracker_automatic" if trial.get("controller", {}).get("mode") == "automatic" else "completed"
+        if not trial["scripted"] and not any(row["decision"]["status"] == expected_status for row in trace["history"]):
             raise ValueError("No completed model request reached the trial")
         elapsed = (trace["finish"] - start) / 1000 if trace["finish"] else trial["duration"]
         dump(folder / "complete.json", {"stock": stock, "done": trace["done"], "elapsed": elapsed})

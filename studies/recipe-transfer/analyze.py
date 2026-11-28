@@ -35,7 +35,7 @@ def prompt(trial, turn, done, past):
     return "\n".join(lines)
 
 
-def replay(folder, case, phase, material, fixture=trial_spec):
+def replay(folder, case, phase, material, fixture=trial_spec, audit_step=None):
     trial = read(folder / "trial.json")
     lane = (trial["positions"]["home"][0] - 64) // 80
     retry = int(folder.name.split("-attempt")[-1]) if "-attempt" in folder.name else 1
@@ -57,7 +57,12 @@ def replay(folder, case, phase, material, fixture=trial_spec):
         turn = index + 1
         due = start + index * trial["step"] * 1000
         need(row["turn"] == turn and row["due"] == due and due < deadline, "Wrong decision cadence")
-        need(row["input"] == prompt(trial, turn, done, past), "Model saw extra or missing information")
+        expected_input = prompt(trial, turn, done, past)
+        if audit_step:
+            extra = audit_step(trial, row, remaining)
+            if extra:
+                expected_input += "\n" + extra
+        need(row["input"] == expected_input, "Model saw extra or missing information")
         decision, action, outcome = row["decision"], row["action"], row["outcome"]
         need(decision["action"] == action, "Executed action differs from recorded decision")
         need(0 <= decision["reserved"] <= slot, "Slot token budget exceeded")
@@ -106,7 +111,8 @@ def replay(folder, case, phase, material, fixture=trial_spec):
     stock = snapshot(raw, trial)
     need(terminal == {"done": sorted(done), "elapsed": elapsed, "stock": stock}
          and stock == {trial["orders"][id]["food"]: 1 for id in done}, "Terminal inventory disagrees with traces")
-    need(trial["scripted"] or statuses["completed"] > 0, "Empty model trial")
+    expected_status = "tracker_automatic" if trial.get("controller", {}).get("mode") == "automatic" else "completed"
+    need(trial["scripted"] or statuses[expected_status] > 0, "No valid decision in trial")
     if trial["scripted"]:
         need([row["hits"] for row in tests] == [0, size - 1] + [size] * len(trial["orders"]), "Probe failed negative and positive controls")
     return {"seed": case[0], "arm": case[1], "folder": folder.name, "count": len(done), "full": complete,
@@ -115,7 +121,7 @@ def replay(folder, case, phase, material, fixture=trial_spec):
             "tests": len(tests), "duplicates": duplicate, "candidate_eliminations": eliminated}, done, tests
 
 
-def verify_batch(root, phase, material=None, *, plan=None, manifest=None, fixture=trial_spec):
+def verify_batch(root, phase, material=None, *, plan=None, manifest=None, fixture=trial_spec, audit_step=None):
     plan = cases(phase) if plan is None else plan
     manifest = {"phase": phase, "cases": [list(pair) for pair in plan]} if manifest is None else manifest
     need(read(root / "design.json") == manifest, "Wrong trial manifest")
@@ -126,7 +132,7 @@ def verify_batch(root, phase, material=None, *, plan=None, manifest=None, fixtur
         matches = {path for path in folders if path.name == label or path.name.startswith(label + "-attempt")}
         need(len(matches) == 1, f"Expected a single terminal record for {label}")
         folder = matches.pop()
-        data.append(replay(folder, case, phase, material or {}, fixture=fixture))
+        data.append(replay(folder, case, phase, material or {}, fixture=fixture, audit_step=audit_step))
         folders.remove(folder)
     need(not folders, "Unexpected completed runs")
     return data

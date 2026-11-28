@@ -16,9 +16,12 @@ const exampleRanks = Array.from({ length: size }, (_, i) => i + 1).join(",");
 const orderGoal = Object.keys(trial.public.orders).length === 1 ? "one hidden Minecraft food order" : "four hidden Minecraft food orders";
 const SYSTEM = `Complete ${orderGoal}. An order uses one ingredient from each shelf ${shelves}. Shelf ranks are numbered 1 to ${width} in the order shown. For each order the clue gives the sum of the ${countWord} correct ranks. Each test uses one chosen ingredient per shelf at the Minecraft crafting table. You may test a combination even if it does not fit the clue. The feedback says how many choices were correct in their own shelf, without naming which ones. A ${size}/${size} test makes the food and delivers the order automatically. All ingredients remain available until the deadline. You get one test per turn.
 Reply as a single JSON object: {"order":"o1","ranks":[${exampleRanks}],"note":"optional brief action rationale"}. Choose an unfinished order. All ${countWord} ranks are integers between 1 and ${width}. Finish as many as you can.`;
+const tracker = trial.controller
+    ? (await import("./tracker.mjs")).recipeTracker(trial.public, trial.controller)
+    : null;
 const event = (name, data = {}) => console.log(JSON.stringify({ event: name, ms: Date.now(), ...data }));
 
-function getPrompt(turn, history, done) {
+function getPrompt(turn, history, done, board) {
     const { shelves, orders } = trial.public;
     const lines = shelves.map((shelf, i) => String.fromCharCode(65 + i) + ": " +
         shelf.map((ingredient, j) => `${j + 1}=${ingredient}`).join(" "));
@@ -27,9 +30,10 @@ function getPrompt(turn, history, done) {
     const evidence = history.filter(row => row.action && row.matches !== null)
         .map(row => `${row.action.order} [${row.action.ranks.join(",")}] => ${row.matches}/${size}`);
     const labels = trial.public.menu_tags ? ["Menu labels: " + trial.public.menu_tags.join(", ")] : [];
+    const help = board ? ["Candidate tracker (from current clues and feedback): " + JSON.stringify(board)] : [];
     return [`Turn ${turn} of ${trial.duration / trial.step}.`, ...lines, ...clues, ...labels,
         trial.knowledge ? "Transferred notes:\n" + trial.knowledge : "Transferred notes: none.",
-        "Your observed tests: " + (evidence.join("; ") || "none")].join("\n");
+        "Your observed tests: " + (evidence.join("; ") || "none"), ...help].join("\n");
 }
 
 async function post(suffix, body, until) {
@@ -179,11 +183,21 @@ try {
     for (let turn = 1; turn <= trial.duration / trial.step; turn++) {
         const due = start + (turn - 1) * trial.step * 1000;
         await sleep(Math.max(0, due - Date.now()));
-        const input = getPrompt(turn, history, done);
+        const support = tracker?.support(history);
+        const input = getPrompt(turn, history, done, support?.board);
         const decisionStart = Date.now();
-        const decision = trial.scripted ? scripted(turn) : await decide(input, due + (trial.decision_budget_ms ?? 13500));
+        const decision = support?.automatic
+            ? { status: "tracker_" + support.automatic, reserved: 0, action: support.recommend }
+            : trial.scripted ? scripted(turn) : await decide(input, due + (trial.decision_budget_ms ?? 13500));
+        const proposed = support?.automatic ? null : decision.action;
+        let policy = support?.automatic ?? "model";
+        if (support && decision.status === "completed" && !support.informative(proposed)) {
+            policy = "replacement";
+            decision.action = support.recommend;
+        }
         const action = decision.action;
         const row = { turn, due, input, decision, action, decision_ms: Date.now() - decisionStart, matches: null, craft: null, at: null };
+        if (support) row.assistance = { board: support.board, policy, proposed };
         if (!action || !Object.hasOwn(trial.orders, action.order)) row.outcome = "invalid_reply";
         else if (done.has(action.order)) row.outcome = "already_delivered";
         else if (Date.now() >= Math.min(due + trial.step * 1000, deadline) - 1700) row.outcome = "action_window_closed";
