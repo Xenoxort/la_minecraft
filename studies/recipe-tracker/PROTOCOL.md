@@ -2,7 +2,7 @@
 
 Can a candidate tracker improve Luna’s performance on real Minecraft crafting, and does a retrieved recipe improve the same tracker?
 
-The study reruns the 24 held-out single-order kitchens from the relevance study in fresh Minecraft worlds. The same shelves, public rank-sum clue, six attempts, 90-second cutoff, physical tools, and 2,500-token per-request cap apply within each match. Every order has four unknown ingredients. A physical test gives the exact number of shelf matches. Minecraft produces the food on a full match, and the server independently reads the delivery chest. A rehearsal uses one separate calibration recipe from the previous study.
+The study reruns the 24 held-out single-order kitchens from the relevance study in fresh Minecraft worlds. The same shelves, public rank-sum clue, six attempts, 90-second cutoff, physical tools, and 2,500-token per-request cap apply within each match. Every order has four unknown ingredients. A physical test gives the exact number of shelf matches. Minecraft produces the food on a full match, and the server independently reads the delivery chest. A rehearsal uses one separate calibration recipe from the previous study. The trial clock starts after the bot sees its table and delivery chest and has all supplies.
 
 ## Conditions
 

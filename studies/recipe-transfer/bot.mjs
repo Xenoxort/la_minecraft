@@ -152,6 +152,27 @@ async function tryRecipe(bot, order, ingredients, matches) {
     return output;
 }
 
+async function waitForBench(bot) {
+    const until = Date.now() + 43_000;
+    const [x, y, z] = trial.positions.home;
+    const required = [...trial.public.shelves.flat(), ...Object.values(trial.orders).map(order => order.ticket)];
+    while (Date.now() < until) {
+        const position = bot.entity?.position;
+        const atHome = position && Math.abs(position.x - x - .5) < 1 &&
+            Math.abs(position.y - y) < 1 && Math.abs(position.z - z - .5) < 1;
+        if (atHome && blockAt(bot, trial.positions.table)?.name === "crafting_table" &&
+            blockAt(bot, trial.positions.outbox)?.name === "chest") {
+            const stock = new Set(bot.inventory.items().map(item => item.name));
+            if (required.every(ingredient => stock.has(ingredient))) {
+                event("bench_ready", { player: trial.player });
+                return;
+            }
+        }
+        await sleep(75);
+    }
+    throw new Error("Bench, delivery chest, or stocked ingredients did not arrive");
+}
+
 async function gate() {
     const until = Date.now() + 45_000;
     while (Date.now() < until) {
@@ -175,6 +196,7 @@ try {
         bot.once("end", () => reject(new Error("Disconnected before spawn")));
     }), sleep(37_000, null, { ref: false }).then(() => { throw new Error("Spawn timed out"); })]);
     event("ready", { player: trial.player });
+    if (trial.require_bench_ready) await waitForBench(bot);
     const start = await gate();
     const deadline = start + trial.duration * 1000;
     const history = [];

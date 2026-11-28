@@ -39,6 +39,7 @@ def manifest(phase):
 
 def fixture(seed, arm, lane, attempt, phase, material, *, bank, targets):
     description = relevance.fixture(seed, "solo", lane, attempt, "test", {}, bank=bank, targets=targets, turns=TURNS)
+    description["require_bench_ready"] = True
     description["arm"] = arm
     description["player"] = f"U{seed}{ARMS.index(arm)}{attempt}"
     if arm == "solo":

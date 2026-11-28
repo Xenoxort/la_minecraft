@@ -77,6 +77,8 @@ def episode(root, server, lane, case, args, material, fixture):
         server.send([f"clear {player}", f"gamemode survival {player}", f"tp {player} {x+.5} {y} {z+.5}",
                      *give, f"say START_{player}"])
         server.mark(f"START_{player}")
+        if trial.get("require_bench_ready"):
+            arena.wait_for(child, log, lambda text: '"event":"bench_ready"' in text, 45)
         start = arena.stamp() + 2200
         dump(folder / "start.json", {"start": start})
         print(f"START {folder.name}", flush=True)

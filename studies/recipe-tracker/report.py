@@ -49,6 +49,10 @@ def summarize(root, bank, phase):
         folder = root / row["folder"]
         trial = read(folder / "trial.json")
         trace = read(folder / "trace.json")
+        events = (folder / "agents.log").read_text().splitlines()
+        bench = [json.loads(line) for line in events if line.startswith('{"event":"bench_ready"')]
+        need(len(bench) == 1 and bench[0]["player"] == trial["player"]
+             and bench[0]["ms"] < trace["start"], "Trial clock started before the bench was verified")
         support = Counter(step["assistance"]["policy"] for step in trace["history"] if "assistance" in step)
         usage = row["usage"]
         rows.append({**row, "support":dict(support), "retrieval":trial["retrieval"],
