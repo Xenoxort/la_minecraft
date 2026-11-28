@@ -6,7 +6,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 
 ARMS = ("solo", "tracker", "tracker_retrieval", "automatic")
-LABELS = ("Luna alone", "Luna +\ntracker", "Luna + tracker\n+ retrieval", "Automatic tracker\n+ retrieval")
+LABELS = ("Luna alone", "Luna +\ntracker", "Luna + tracker\n+ retrieval", "Automatic\ntracker + retrieval")
 COLORS = ("#667385", "#419488", "#08786f", "#b2653b")
 
 
@@ -19,7 +19,7 @@ def render(report, stem):
     bx.bar_label(bx.bar(range(4), times, color=COLORS, width=.64),
                  labels=[f"{value:.1f} s" for value in times], padding=4, fontsize=9)
     count = summary[0]["n"]
-    ax.set(ylim=(0, count + 2), ylabel=f"Verified deliveries out of {count}", title="Completion by six attempts")
+    ax.set(ylim=(0, count + 2), yticks=range(0, count + 1, 6), ylabel=f"Verified deliveries out of {count}", title="Completion by six attempts")
     bx.set(ylim=(0, 98), ylabel="Mean seconds through finish or cutoff", title="Wall-clock time")
     for plot in (ax, bx):
         plot.set(xticks=range(4), xticklabels=LABELS)
