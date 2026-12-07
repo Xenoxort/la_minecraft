@@ -78,4 +78,6 @@ The camera overlay timer is trial time. The trim point is file time. Review `cap
 
 ## Recorded examples
 
+The [60-second presentation clip](demo/MineCollab-Hells-Kitchen-60s.mp4) is a continuous excerpt from the live always-open Harvest recording. It starts at file time 00:50 of the terrain-trimmed capture. The chat and clock show the bots coordinating an item handoff and continuing to craft.
+
 The always-open excerpt comes from a run in which both bots stayed connected and the server verified four of eight items at the deadline. The 20/40 excerpt comes from a run in which Jill’s Minecraft connection timed out and the server could not obtain her terminal inventory. Both bots joined and made model calls in both runs. These clips illustrate the environment and schedules. The schedule comparison uses the archived 36 episodes.
