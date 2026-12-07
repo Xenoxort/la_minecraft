@@ -1,5 +1,7 @@
 # MineCollab demo recordings
 
+The [9 December PowerPoint](MineCollab-Project-Presentation-2026-12-09.pptx) embeds the one-minute clip on slide 3. The [PDF handout](MineCollab-Project-Presentation-2026-12-09.pdf) shows a still from the same clip. See the [project report](PROJECT_REPORT.md) for the full methods and results.
+
 The live clips come from fresh 240-second Harvest runs with separate Minecraft servers and the same eight-goal setup. The overhead Prismarine Viewer camera follows the live Minecraft scene from a fixed position. The text overlay shows the current relay phase and last delivered message. It stays on screen until a later message arrives. The published clips start after the terrain has loaded. Demo runs are separate from the archived study.
 
 The [3× side-by-side clip](demo/MineCollab-Harvest-Side-by-Side-3x.mp4) aligns two 90-second excerpts near the same point in the live Harvest runs and plays them in 30 seconds. Always-open chat is on the left. The 20-second open and 40-second closed schedule is on the right. One bot in the alternating run disconnected, as noted below.
