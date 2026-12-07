@@ -2,6 +2,8 @@
 
 The live clips come from fresh 240-second Harvest runs with separate Minecraft servers and the same eight-goal setup. The overhead Prismarine Viewer camera follows the live Minecraft scene from a fixed position. The text overlay shows the current relay phase and last delivered message. It stays on screen until a later message arrives. The published clips start after the terrain has loaded. Demo runs are separate from the archived study.
 
+The [3× side-by-side clip](demo/MineCollab-Harvest-Side-by-Side-3x.mp4) aligns two 90-second excerpts near the same point in the live Harvest runs and plays them in 30 seconds. Always-open chat is on the left. The 20-second open and 40-second closed schedule is on the right. One bot in the alternating run disconnected, as noted below.
+
 ## Recreate the Woodwork comparison video
 
 The split-screen video is a 3× replay of the actual recorded Woodwork trajectories, inventories, and delivered chat from the 12-minute cohort. The colors identify the same two agents across both panels. The map is schematic. The panels freeze at the server-verified completion times, 187.9 seconds for always-open chat and 73.7 seconds for 20/40 chat. This is one matched recipe set.
